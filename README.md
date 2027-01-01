@@ -2,7 +2,7 @@
 
 I work on AV systems, from tuning audio to designing display networks. I also build software that helps teams qualify leads, explore codebases and track sports markets.
 
-[Explore my AV consulting work](https://experientialportfolio.vercel.app/)
+[Explore my AV consulting work](https://brianandersonav.com/)
 
 ## Selected software projects
 
