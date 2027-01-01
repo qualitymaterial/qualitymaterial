@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @qualitymaterial
-- 👀 I’m interested in ...Learning Web Development and eventually the additional tools required to work in Web 3
-- 🌱 I’m currently learning ... css, I know basic but I'm moving along and commiting myself to learning a liitle bit more everyday.
-- 💞️ I’m looking to collaborate on ... Anything really, I'd love to learn more about public goods on ethereum.
+# Hi, I’m Brian Anderson
 
+I work on AV systems, from tuning audio to designing display networks. I also build software that helps people explore codebases and track changes in sports markets.
 
-<!---
-qualitymaterial/qualitymaterial is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Explore my AV consulting work](https://experientialportfolio.vercel.app/)
+
+## Selected software projects
+
+- **[Local AI Harness](https://github.com/qualitymaterial/local-ai-harness)** lets you ask questions about a codebase, review changes and draft patches from the terminal using a local model or Claude.
+- **[Stratum Sports](https://github.com/qualitymaterial/Stratum-Sports)** tracks NBA betting markets in a web dashboard built with Next.js, FastAPI and PostgreSQL.
